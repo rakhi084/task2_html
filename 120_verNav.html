@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive navigation</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+    <style>
+        .head-con{
+            display:flex;
+            justify-content: space-between;/* creating the space between the itsems of the box*/
+            align-items: center;
+            flex-wrap: wrap;/*making the navigation responsive*/
+            background-color: aliceblue;
+            border-radius: 10px;
+        }
+        /*styling the list itsem such as home */
+        ul{
+            display:flex;
+            list-style:none;
+            gap: 40px;
+
+        }
+        /* logo and image are in one dove keep them close*/
+        .logo-con{
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            align-items: center;
+        }
+        /* using input tag to create the search bar*/
+        #search{
+            width: 300px;
+            height: 30px;
+            border-radius: 15px;
+            border: none;
+            background-color: antiquewhite;
+            text-align: end;
+        }
+        /*using achor for navigating to other page*/
+        a{
+            text-decoration: none;
+            color: black;
+        }
+        /* ion for the accoung symbol*/
+        .fa-circle-user{
+            font-size: 30px;
+        }
+
+    </style>
+</head>
+<body>
+    <header class="head-con">
+        <div class="logo-con">
+            <!-- logo -->
+        <img src="https://static.vecteezy.com/system/resources/previews/013/657/559/non_2x/r-logo-design-template-vector.jpg" alt="rc_logo" height="45px" width="45px";>
+        <h1>
+            rc blog
+        </h1>
+        <!--input search -->
+        </div>
+        <input type="search" name="search" id="search" placeholder="search..">
+        <!-- navigation  menu -->
+        <nav>
+            <ul>
+                <li><a href="#">home</a></li>
+                <li><a href="#">about</a></li>
+                <li><a href="#">contact</a></li>
+            </ul>
+        </nav>
+        <!-- account icon -->
+        <i class="fa-solid fa-circle-user"></i>
+
+
+    </header>
+</body>
+</html>

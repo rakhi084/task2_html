@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>coming soon </title>
+    <!--importing the font from the google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+<!--closing the header-->
+<style>
+    /* styling the bosy with black background and white text*/
+    body{
+        background-color: black;
+        color: white;
+        text-align: center;
+        font-family: 'Bungee', cursive;
+        font-size: 50px;
+    }
+</style>
+</head>
+<body>
+    <!--section with coming soon-->
+   <section>
+       <h1>coming soon</h1>
+       <h2 id="t"></h2>
+   </section> 
+   <!--closing the section-->
+
+</body>
+<script>
+    //starting the script with importing the h2 with id 
+let h = 1, m = 1, s = 10;
+//setting the default timer value
+setInterval(() => {
+  document.getElementById("t").innerText = h + ":" + m + ":" + s;
+// for every 1000 mili seconds the time will be reduced only by 1 seconds 
+  s--;
+
+  if (s < 0) {
+    s = 59;
+    m--;
+  }
+  // if 60 sec pass reduce m by one and set s to 59
+
+  if (m < 0) {
+    m = 59;
+    h--;
+  }
+
+}, 1000);
+</script>
+
+
+</html>

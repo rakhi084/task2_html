@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formhiddenfield</title>
+</head>
+<body>
+    <!--form with hidden filed are such fileds which are hidden to user -->
+    <!--these are used to send the information to the server-->
+    <form>
+        <label for="name">name</label>
+        <input type="text" name="name"  id="name" placeholder="enter your name" ><br>
+        <label for="email">email</label>
+        <input type="email" name="email" id="email" placeholder="enter your email" ><br>
+        <label for="password">password</label>
+        <input type="password" name="password" id="password" placeholder="enter your password" ><br>
+        <!--this hidden filed we should give type=hidden-->
+        <input type="hidden" id="cus_id" value="12345">
+        <input type="submit" value="submit">
+    </form>
+</body>
+</html>

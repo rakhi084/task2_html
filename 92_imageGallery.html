@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>image gallary</title>
+    <style>
+        .child-con{
+            /* child conatiner styling*/
+            border: 2px solid black;
+            width: 500px;
+            height: 500px;
+            margin: 10px;
+            }
+            /* end of the child styling*/
+            /* changing the width of image to fir the div*/
+            .child-con img{
+                width: 100%;
+                height: 100%;
+            }
+                    /* giving the paret container flex property*/
+
+            .parent-con{
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: space-evenly;
+            }
+
+    </style>
+</head>
+<body>
+    <!--heading of the image glallery-->
+    <h1 style="text-align: center;"> the image gallery</h1>
+    <!--parent container-->
+    <div class="parent-con">
+        <!--child container-->
+        <div class="child-con"><img src="https://images.pexels.com/photos/236047/pexels-photo-236047.jpeg?cs=srgb&dl=landscape-nature-sky-236047.jpg&fm=jpg"alt="img"></div>
+        <div class="child-con"><img src="https://www.pixelstalk.net/wp-content/uploads/2016/07/3840x2160-Images-Free-Download.jpg"alt="img"></div>
+        <div class="child-con"><img src="https://images.pexels.com/photos/459225/pexels-photo-459225.jpeg?cs=srgb&dl=daylight-environment-forest-459225.jpg&fm=jpg"alt="img"></div>
+        <div class="child-con"><img src="https://th.bing.com/th/id/R.280cdd3aa1f414c63aa6ee69e8a7ab8a?rik=niN8zCyPqXmkaw&riu=http%3a%2f%2fwww.pixelstalk.net%2fwp-content%2fuploads%2f2016%2f06%2fHigh-Res-Backgrounds-Free-Download.jpg&ehk=kiER%2f1iZQIBkiNaflq2adEbJgQqqvCBiNMSKeS2s%2fSQ%3d&risl=1&pid=ImgRaw&r=0"alt="img"></div>
+        <div class="child-con"><img src="https://images.pexels.com/photos/2059466/pexels-photo-2059466.jpeg?cs=srgb&dl=-2059466.jpg&fm=jpg"alt="img"></div>
+        <div class="child-con"><img src="https://www.pixelstalk.net/wp-content/uploads/2016/08/Nature-wallpapers-Full-HD-backgroud.jpg"alt="img"></div>
+        <div class="child-con"><img src="https://i2.wp.com/files.all-free-download.com/downloadfiles/wallpapers/1920_1080/peaceful_lake_wallpaper_landscape_nature_1208.jpg"alt="img"></div>
+        <div class="child-con"><img src="https://www.pixelstalk.net/wp-content/uploads/2016/08/Best-Nature-Full-HD-Images-For-Desktop.jpg"alt="img"></div>
+        <div class="child-con"><img src="https://images.pexels.com/photos/30994370/pexels-photo-30994370.jpeg?cs=srgb&dl=pexels-optical-chemist-340351297-30994370.jpg&fm=jpg"alt="img"></div>
+        <div class="child-con"><img src="https://www.pixelstalk.net/wp-content/uploads/2016/07/Background-Beautiful-Nature-Images-HD.jpg"alt="img"></div>
+        <div class="child-con"><img src="https://4.bp.blogspot.com/_EZ16vWYvHHg/TNQ1ZVmk-2I/AAAAAAAATEM/3Vv2hIdMFLA/s1600/www.FreeAmazingPictures.com-Sc-1.jpg"alt="img"></div>
+        <div class="child-con"><img src="https://2.bp.blogspot.com/_EZ16vWYvHHg/S79tDYAX1bI/AAAAAAAAJ2w/Do2kAV8FCIE/s1600/www.BancodeImagenesGratuitas.com-FAP-17.jpg"alt="img"></div>
+        <!--end of the child container-->
+    </div>
+    <!--end of the parent container-->
+</body>
+</html>

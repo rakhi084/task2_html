@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mutiStepForm</title>
+    <style>
+        /*styling the div*/
+        div{
+            border: 2px solid black;
+            width: 700px;
+            height: 100vh;/* giving the height to view height*/
+            margin: 10px;
+            display: flex  ;
+            justify-content: center;
+            align-items: center;
+        }
+        /* end of styling of div*/
+    </style>
+</head>
+<body>
+    <!--creating the multi step form-->
+    <!--personal information section id should be same as href-->
+    <section id="personal information">
+        <h2> personal information</h2>
+        <div>
+    <form action="" method="post">
+        
+        <label for="name">name</label>
+        <input type="text" name="name" id="name" placeholder="name"><br>
+        <label for="age">age</label>
+        <input type="number" name="age" id="age" placeholder="enter your age"><br>
+        <label for="email">email</label>
+        <input type="email" name="email" id="email" placeholder="email"><br>
+        <label for="password">password</label>
+        <input type="password" name="password" id="password" placeholder="password"><br>
+        <a href="#educationainfo">next</a>
+    </form>
+    </div>
+    </section>
+    <!--end of personal information section-->
+
+
+    <!--start of education info section-->
+    <section id="educationainfo">
+        <h2>education info</h2><br>
+        <div>
+           
+            <form>
+                 
+                <label for ="degree">degree</label>
+                <input type="text" name="degree" id="degree" placeholder="enter your degree"><br>
+                <label for="university">university</label>
+                <input type="text" name="university" id="university" placeholder="enter your university"><br>
+                
+                <a href="#skills">next</a>
+            </form>
+        </div>
+    </section>
+    <!--end of education info section-->
+    <!--start of skills section-->
+    <section id="skills">
+        <h2>skills</h2>
+        <div>
+            <form>
+                
+        <label for="language">language</label>
+        <input type="checkbox" name="language" id="language" value="english">c
+        <input type="checkbox" name="language" id="language" value="hindi">java
+        <input type="checkbox" name="language" id="language" value="telugu">python
+        <br> 
+        <label for="framework">framework</label>
+        <input type="checkbox" name="framework" id="framework" value="react">react
+        <input type="checkbox" name="framework" id="framework" value="angular">angular
+        <input type="checkbox" name="framework" id="framework" value="vue">vue
+        <br>
+        <input type="submit" value="submit">   
+            </form>
+        </div>
+    </section>
+    <!--end of skills section-->    
+    <!--form willbe submitted here -->
+</body>
+</html>

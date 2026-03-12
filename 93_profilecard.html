@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>profile card</title>
+    <style>
+        /* the aprent container styling and child container styling */
+        .parent-con{
+            display: flex;
+            justify-content:center;
+            /* align-items: center; */
+            border:2px solid black;
+            width: 250px;
+            height: 400px;
+            
+        }
+        .child-con{
+           
+            width: 100px;
+            height: 100px;
+           
+        }
+        /*styling the image inside the child container giving it circular shape*/
+        .child-con img{
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+        }
+        /* aliging the text in center*/
+        .parent-con h2{
+            text-align: center;
+            margin: 10px;
+        }
+        .parent-con h3{
+            text-align: left;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!--starting of perent container-->
+    <div class="parent-con">
+        <!--starting of child container-->
+        <div class="child-con">
+            <h2>profile card</h2>
+            <!--image tag with online link-->
+            <img src="https://tse4.mm.bing.net/th/id/OIP.-PxCQiKaMe1OYHw4jPMA3gHaEo?rs=1&pid=ImgDetMain&o=7&rm=3"alt="img">
+            <h3>name:</h3>
+            <h3>profession:</h3>
+            <h3>location:</h3>
+            <h3>age:</h3>
+        </div>
+        <!--ending of child container-->
+            
+    </div>
+    <!--ending of parent container-->
+</body>
+</html>

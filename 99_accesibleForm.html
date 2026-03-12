@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>access form</title>
+</head>
+<body>
+    <!--we use aira tag for screen readers-->
+    <form aria-labelledby="formTitle">
+  <!-- aria-labelledby: tells screen readers the form title -->
+        <!-- for  the label should be same as the id of the input-->
+  <h2 id="formTitle">Login Form</h2>
+   <label for="username">Username</label>
+  <input
+    type="text"
+    id="username"
+    aria-required="true" ><br>
+     <!-- aria-required:tells screen readers this field is mandatory -->
+    <label for="password">Password</label>
+  <input
+    type="password"
+    id="password"
+    aria-required="true">
+    <!-- aria-required:tells screen reader this field is mandatory -->
+</body>
+</html>
